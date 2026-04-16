@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的作品集</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1200px;
+        }
+
+        header {
+            text-align: center;
+            color: white;
+            margin-bottom: 60px;
+            animation: slideDown 0.8s ease;
+        }
+
+        h1 {
+            font-size: 3.5rem;
+            font-weight: 700;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+        }
+
+        .subtitle {
+            font-size: 1.3rem;
+            opacity: 0.9;
+            font-weight: 300;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 15px;
+            padding: 30px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+            transform: translateY(0);
+            transition: all 0.3s ease;
+            animation: fadeInUp 0.8s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+        }
+
+        .card-icon {
+            font-size: 3rem;
+            margin-bottom: 15px;
+        }
+
+        .card h2 {
+            color: #667eea;
+            margin-bottom: 10px;
+            font-size: 1.5rem;
+        }
+
+        .card p {
+            color: #555;
+            line-height: 1.6;
+            font-size: 0.95rem;
+        }
+
+        footer {
+            text-align: center;
+            color: white;
+            margin-top: 40px;
+            padding: 20px;
+            opacity: 0.8;
+            animation: fadeIn 1.2s ease;
+        }
+
+        .social-links {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            margin-top: 20px;
+            flex-wrap: wrap;
+        }
+
+        .social-links a {
+            color: white;
+            text-decoration: none;
+            font-size: 0.95rem;
+            padding: 8px 15px;
+            border: 2px solid white;
+            border-radius: 25px;
+            transition: all 0.3s ease;
+        }
+
+        .social-links a:hover {
+            background: white;
+            color: #667eea;
+        }
+
+        @keyframes slideDown {
+            from {
+                opacity: 0;
+                transform: translateY(-30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+            }
+            to {
+                opacity: 1;
+            }
+        }
+
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2.5rem;
+            }
+
+            .subtitle {
+                font-size: 1rem;
+            }
+
+            .grid {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>✨ 歡迎來到我的世界</h1>
+            <p class="subtitle">創新、設計、開發</p>
+        </header>
+
+        <div class="grid">
+            <div class="card">
+                <div class="card-icon">💻</div>
+                <h2>Web 開發</h2>
+                <p>使用最新的前端技術創建出色的網站和應用，提供卓越的用戶體驗。</p>
+            </div>
+
+            <div class="card">
+                <div class="card-icon">🎨</div>
+                <h2>UI/UX 設計</h2>
+                <p>精心設計每一個細節，打造美觀易用的界面。讓用戶享受美妙的互動體驗。</p>
+            </div>
+
+            <div class="card">
+                <div class="card-icon">🚀</div>
+                <h2>全棧開發</h2>
+                <p>前後端全面掌握，從想法到實現，打造完整的解決方案。</p>
+            </div>
+
+            <div class="card">
+                <div class="card-icon">📱</div>
+                <h2>響應式設計</h2>
+                <p>確保網站在所有設備上完美顯示，提供一致的體驗。</p>
+            </div>
+
+            <div class="card">
+                <div class="card-icon">⚡</div>
+                <h2>性能優化</h2>
+                <p>追求極速體驗，優化每一行代碼，讓應用快如閃電。</p>
+            </div>
+
+            <div class="card">
+                <div class="card-icon">🔧</div>
+                <h2>技術方案</h2>
+                <p>根據需求提供最佳的技術架構，解決複雜問題。</p>
+            </div>
+        </div>
+
+        <footer>
+            <p>&copy; 2026 年。用心打造每一個項目。</p>
+            <div class="social-links">
+                <a href="#github">GitHub</a>
+                <a href="#twitter">Twitter</a>
+                <a href="#linkedin">LinkedIn</a>
+                <a href="#email">Email</a>
+            </div>
+        </footer>
+    </div>
+</body>
+</html>
